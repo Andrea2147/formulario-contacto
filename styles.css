@@ -1,0 +1,99 @@
+/* Estilos generales de la página */
+body{
+    font-family: Arial, sans-serif; /* Define la fuente del texto */
+    background-color: #f4f4f4; /* Color de fondo de la página */
+    margin:0; /* Elimina los márgenes predeterminados del navegador */
+}
+
+/* Estilo del encabezado de la página */
+header{
+    background:#885080; /* Color de fondo del encabezado */
+    color:rgb(20, 0, 0); /* Color del texto */
+    text-align:center; /* Centra el texto horizontalmente */
+    padding:20px; /* Espacio interno alrededor del contenido */
+}
+
+/* Contenedor principal de la página */
+main{
+    display:flex; /* Usa flexbox para organizar los elementos */
+    justify-content:center; /* Centra el contenido horizontalmente */
+    align-items:center; /* Centra el contenido verticalmente */
+    padding:40px; /* Espacio interno alrededor del contenido */
+}
+
+/* Contenedor del formulario */
+.form-container{
+    background:rgb(207, 199, 199); /* Color de fondo del formulario */
+    padding:30px; /* Espacio interno */
+    border-radius:8px; /* Bordes redondeados */
+    width:100%; /* Ocupa todo el ancho disponible */
+    max-width:500px; /* Limita el ancho máximo del formulario */
+    box-shadow:0 0 10px rgba(0,0,0,0.1); /* Sombra alrededor del formulario */
+}
+
+/* Organización del formulario */
+form{
+    display:flex; /* Utiliza flexbox */
+    flex-direction:column; /* Coloca los elementos en columna */
+}
+
+/* Estilo de las etiquetas de los campos */
+label{
+    margin-top:10px; /* Espacio superior entre etiquetas */
+    font-weight:bold; /* Texto en negrita */
+}
+
+/* Estilo de los campos de texto y área de mensaje */
+input, textarea{
+    padding:10px; /* Espacio interno */
+    margin-top:5px; /* Espacio entre la etiqueta y el campo */
+    border:1px solid #ccc; /* Borde gris claro */
+    border-radius:5px; /* Bordes redondeados */
+}
+
+/* Tamaño específico del área de texto */
+textarea{
+    height:120px; /* Altura del área de mensaje */
+}
+
+/* Estilo del botón de enviar */
+button{
+    margin-top:20px; /* Espacio superior */
+    padding:12px; /* Espacio interno del botón */
+    border:none; /* Elimina el borde */
+    background:#d939ae8f; /* Color de fondo del botón */
+    color:white; /* Color del texto */
+    font-size:16px; /* Tamaño del texto */
+    border-radius:5px; /* Bordes redondeados */
+    cursor:pointer; /* Cambia el cursor a una mano al pasar sobre el botón */
+}
+
+/* Efecto cuando el usuario pasa el mouse sobre el botón */
+button:hover{
+    background:#9c1fb5; /* Cambia el color del botón al pasar el mouse */
+}
+
+/* Estilo del mensaje de error */
+.error{
+    color:rgb(12, 26, 14); /* Color del texto del error */
+    margin-top:10px; /* Espacio superior */
+}
+
+/* Estilo del pie de página */
+footer{
+    text-align:center; /* Centra el texto */
+    padding:10px; /* Espacio interno */
+    background:#2c3e50; /* Color de fondo */
+    color:white; /* Color del texto */
+}
+
+/* DISEÑO RESPONSIVO */
+/* Se aplica cuando la pantalla es menor o igual a 600px (celulares) */
+
+@media (max-width:600px){
+
+.form-container{
+    padding:20px; /* Reduce el espacio interno para pantallas pequeñas */
+}
+
+}

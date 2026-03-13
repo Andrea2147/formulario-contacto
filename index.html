@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<!-- Define el tipo de documento HTML5 -->
+
+<html lang="es">
+<!-- Indica que la página está en español -->
+
+<head>
+    <!-- Contiene la configuración de la página -->
+
+    <meta charset="UTF-8">
+    <!-- Permite usar caracteres especiales como á, é, í -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Hace que la página sea responsiva en celulares y tablets -->
+
+    <title>Formulario de Contacto</title>
+    <!-- Título que aparece en la pestaña del navegador -->
+
+    <link rel="stylesheet" href="styles.css">
+    <!-- Conecta el archivo CSS con la página -->
+</head>
+
+<body>
+
+<!-- Encabezado principal de la página -->
+<header>
+    <h1>Formulario de Contacto</h1>
+</header>
+
+<!-- Contenido principal de la página -->
+<main>
+
+    <!-- Sección que contiene el formulario -->
+    <section class="form-container">
+
+        <!-- Formulario de contacto -->
+        <form id="contactForm">
+
+            <!-- Campo para ingresar el nombre completo -->
+            <label for="nombre">Nombre Completo</label>
+            <input type="text" id="nombre" name="nombre" required>
+            <!-- required obliga a llenar el campo -->
+
+            <!-- Campo para ingresar el correo electrónico -->
+            <label for="email">Correo Electrónico</label>
+            <input type="email" id="email" name="email" required>
+            <!-- type="email" valida que tenga formato de correo -->
+
+            <!-- Campo para el asunto del mensaje -->
+            <label for="asunto">Asunto</label>
+            <input type="text" id="asunto" name="asunto" required>
+
+            <!-- Área para escribir el mensaje -->
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" maxlength="500" required></textarea>
+            <!-- maxlength limita el mensaje a 500 caracteres -->
+
+            <!-- Lugar donde se mostrará el mensaje de error -->
+            <p id="error" class="error"></p>
+
+            <!-- Botón para enviar el formulario -->
+            <button type="submit">Enviar</button>
+
+        </form>
+
+    </section>
+</main>
+
+<!-- Pie de página -->
+<footer>
+    <p>© 2026 Contacto Web</p>
+</footer>
+
+<!-- Script para validar el formulario -->
+<script>
+
+    // Selecciona el formulario y agrega un evento cuando se envía
+    document.getElementById("contactForm").addEventListener("submit", function(event){
+
+        // Obtiene los valores ingresados por el usuario
+        let nombre = document.getElementById("nombre").value.trim();
+        let email = document.getElementById("email").value.trim();
+        let asunto = document.getElementById("asunto").value.trim();
+        let mensaje = document.getElementById("mensaje").value.trim();
+
+        // Elemento donde se mostrará el error
+        let error = document.getElementById("error");
+
+        // Verifica si algún campo está vacío
+        if(nombre === "" || email === "" || asunto === "" || mensaje === ""){
+            
+            // Evita que el formulario se envíe
+            event.preventDefault();
+
+            // Muestra mensaje de error
+            error.textContent = "⚠ Todos los campos son obligatorios.";
+        }
+        else{
+
+            // Limpia el mensaje de error
+            error.textContent = "";
+
+            // Muestra mensaje de éxito
+            alert("Formulario enviado correctamente ✅");
+        }
+
+    });
+
+</script>
+</body>
+</html>
